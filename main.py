@@ -1,4 +1,4 @@
-LINE = "hey. ur mug here. empty since 11, just cold dregs and a brown ring. u've read that email 4 times. it's 3pm. refill me or i retire as a pen holder. i HATE pens"
+LINE = "hey. ur mug. empty since 11, cold dregs + a brown ring. u yawned thru that 2pm call. it's 3pm. refill me or i retire as a pen holder. i HATE pens. they leak"
 
 def main():
     print(LINE)
